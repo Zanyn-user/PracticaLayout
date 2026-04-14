@@ -11,6 +11,7 @@ body {
     gap: 20px;
 }
 
+
 #content-1 {
     width: 100%;
     text-align: center;
@@ -41,16 +42,23 @@ body {
     }
 }
 
-@media (min-width: 768px) {
-    .box {
-        width: 45%;
+
+@media (min-width: 767px) {
+
+    #content-2,
+    #content-3 {
+        width: 48%;
+    }
+
+    #content-4 {
+        width: 100%;
     }
 }
 
 
-@media (min-width: 1200px) {
+@media (min-width: 979px) {
     .box {
-        width: 30%;
-        max-width: 350px;
+        flex: 0 0 30%;
+        max-width: 30%;
     }
 }
